@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Lunch",
+        "amount": 100,
+        "category": "Food"
+    },
+    {
+        "name": "Bus",
+        "amount": 434,
+        "category": "Travel"
+    },
+    {
+        "name": "club",
+        "amount": 300.0,
+        "category": "gaming"
+    },
+    {
+        "name": "Renovation",
+        "amount": 5000.0,
+        "category": "Housing",
+        "date": "2026-12-25"
+    }
+]
